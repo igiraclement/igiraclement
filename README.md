@@ -40,6 +40,9 @@ I have contributed to workflow development, testing, resource configuration and 
 
 All nine contributions above were merged into the nf-core/pathogenepidemiology repository.
 
+**Additional contribution (under review)**
+
+- [PR #95](https://github.com/nf-core/pathogenepidemiology/pull/95) — Improved consensus FASTA generation by representing explicitly missing VCF genotypes as `N`, with nf-test regression coverage.
 ### Malaria WGS integration testing
 
 I developed the original malaria whole-genome sequencing integration test for the pathogenepidemiology workflow in [PR #74](https://github.com/nf-core/pathogenepidemiology/pull/74). The work was subsequently carried forward and completed through [PR #85](https://github.com/nf-core/pathogenepidemiology/pull/85), led by Bilal Asser.
