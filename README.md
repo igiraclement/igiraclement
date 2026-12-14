@@ -19,7 +19,7 @@ I contribute to open-source bioinformatics through the [nf-core](https://nf-co.r
 
 ### nf-core/pathogenepidemiology
 
-I have contributed to workflow development, testing, resource configuration and phylogenetic analysis.
+I proposed the concept for nf-core/pathogenepidemiology: a profile-based Nextflow pipeline for genomic epidemiology of predefined pathogens. I have also contributed to its development through workflow engineering, testing and validation, resource configuration, and phylogenetic analysis, with an initial focus on malaria genomic surveillance.
 
 **Workflow engineering and resource configuration**
 - [PR #53](https://github.com/nf-core/pathogenepidemiology/pull/53) — Added configurable process resource limits for CPUs, memory and execution time.
